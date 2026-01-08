@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر االاقمشة الفاخرة</title>
+    <style>
+        :root {
+            --sky-blue: #0a090a;
+            --navy-glow: rgba(10, 10, 10, 0.7);
+            --navy-deep: #838087;
+        }
+
+        body {
+    background: linear-gradient(180deg, var(--sky-blue) 0%, var(--navy-deep) 100%);            font-family: 'Cairo', sans-serif;
+            margin: 0; padding: 0;
+            color:white;
+            display: flex; flex-direction: column; align-items: center;
+        }
+
+        header { width: 100%; padding: 40px 0; text-align: center; position: relative; }
+
+        /* سلة التسوق */
+        .cart-trigger {
+            position: absolute; top: 40px; left: 50px; cursor: pointer;
+            background: rgb(39, 19, 121); padding: 10px 20px; border-radius: 30px;
+            box-shadow: 0 0 15px var(--navy-glow); display: flex; align-items: center; gap: 10px;
+        }
+
+        .cart-count { background: var(--navy-deep); color: rgb(114, 175, 190); padding: 2px 8px; border-radius: 50%; font-weight: bold; }
+
+        /* شبكة المنتجات */
+        .container {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px; width: 90%; max-width: 1200px; padding-bottom: 50px;
+        }
+
+        .card { display: flex; flex-direction: column; align-items: center; }
+
+        /* صندوق الصورة بدون حدود مع توهج كحلي */
+        .image-box {
+            width: 100%; height: 250px; background-color: #fff;
+            border-radius: 20px; box-shadow: 0 0 25px var(--navy-glow);
+            margin-bottom: 20px; overflow: hidden; /* لإخفاء أطراف الصورة الزائدة */
+        }
+
+        .image-box img { width: 100%; height: 100%; object-fit: cover; }
+
+        .btn-add {
+            background-color: var(--navy-deep); color: white; border: none;
+            padding: 12px 30px; border-radius: 50px; font-weight: bold;
+            cursor: pointer; box-shadow: 0 0 15px var(--navy-glow); transition: 0.3s;
+        }
+
+        .btn-add:hover { box-shadow: 0 0 25px var(--navy-deep); transform: translateY(-3px); }
+
+        /* نافذة السلة */
+        .cart-modal {
+            display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.6); backdrop-filter: blur(5px); z-index: 1000;
+            justify-content: center; align-items: center;
+        }
+
+        .modal-content {
+            background: white; width: 90%; max-width: 500px; border-radius: 20px;
+            padding: 30px; box-shadow: 0 0 30px var(--navy-deep); position: relative;
+        }
+
+        .close-modal { position: absolute; top: 15px; right: 20px; font-size: 25px; cursor: pointer; }
+
+        .cart-item { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #eee; }
+
+        .remove-btn { background: #ff4757; color: white; border: none; padding: 5px 10px; border-radius: 8px; cursor: pointer; }
+
+        .btn-checkout {
+            background-color: #25d366; color: white; border: none; width: 100%;
+            padding: 15px; border-radius: 15px; font-size: 18px; font-weight: bold;
+            cursor: pointer; margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+       <header>
+               <h1>متجر لبيع االاقمشة</h1>
+    </header>
+
+    <main class="container">
+                <div class="card">
+            <div class="image-box">
+                <img src="c:\Users\DBI\Desktop\مجلد جديد (2)\20220208_183935.jpg" alt="عطر 1">
+            </div>
+            <div style="font-weight:bold; margin-bottom:10px;">قماش جلابيات</div>
+        <button class="btn-add" onclick="window.location.href='sh1.html'">المزيد</button>
+        </div>
+
+        <div class="card">
+            <div class="image-box">
+                <img src="c:\Users\DBI\Desktop\مجلد جديد (2)\IMG-20210301-WA0025.jpg" alt="عطر 2">
+            </div>
+            <div style="font-weight:bold; margin-bottom:10px;">قماش صافي </div>
+        <button class="btn-add" onclick="window.location.href='sh2.html'">المزيد</button>
+        </div>
+
+        <div class="card">
+            <div class="image-box">
+                <img src="c:\Users\DBI\Desktop\مجلد جديد (5)\IMG-20250518-WA0011.jpg" alt="عطر 3">
+            </div>
+            <div style="font-weight:bold; margin-bottom:10px;">طراريح منقشة</div>
+        <button class="btn-add" onclick="window.location.href='sh3.html'">المزيد</button>
+        </div>
+        
+<div class="card">
+            <div class="image-box">
+                <img src="c:\Users\DBI\Desktop\مجلد جديد (3)\IMG-20250521-WA0036.jpg" alt="عطر 3">
+            </div>
+            <div style="font-weight:bold; margin-bottom:10px;">طراريح</div>
+        <button class="btn-add" onclick="window.location.href='sh4.html'">المزيد</button>
+        </div>
+
+
+
+    </main>
+</body>
+</html>
